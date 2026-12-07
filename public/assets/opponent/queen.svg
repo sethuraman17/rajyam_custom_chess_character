@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 220">
+  <defs>
+    <linearGradient id="queenStone" x1="18%" y1="0%" x2="82%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="16%" stop-color="#d5dde6"/>
+      <stop offset="48%" stop-color="#3d4656"/>
+      <stop offset="100%" stop-color="#07080c"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="206" rx="54" ry="9" fill="#000" opacity="0.45"/>
+  <path fill="url(#queenStone)" stroke="#f7fafc" stroke-width="3.5" stroke-linejoin="round" d="M26 176h108l-10 20H36z"/>
+  <path fill="url(#queenStone)" stroke="#f7fafc" stroke-width="3.5" stroke-linejoin="round" d="M34 92l16 74h60l16-74-20 22-16-28-10 18-10-18-16 28z"/>
+  <circle cx="34" cy="84" r="11" fill="url(#queenStone)" stroke="#f7fafc" stroke-width="3"/>
+  <circle cx="58" cy="58" r="10" fill="url(#queenStone)" stroke="#f7fafc" stroke-width="3"/>
+  <circle cx="80" cy="42" r="12" fill="url(#queenStone)" stroke="#f7fafc" stroke-width="3"/>
+  <circle cx="102" cy="58" r="10" fill="url(#queenStone)" stroke="#f7fafc" stroke-width="3"/>
+  <circle cx="126" cy="84" r="11" fill="url(#queenStone)" stroke="#f7fafc" stroke-width="3"/>
+  <circle cx="80" cy="42" r="4" fill="#f8fafc"/>
+  <ellipse cx="70" cy="120" rx="10" ry="22" fill="#fff" opacity="0.2"/>
+</svg>

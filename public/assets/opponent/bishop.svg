@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 220">
+  <defs>
+    <linearGradient id="bishopStone" x1="18%" y1="0%" x2="82%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="16%" stop-color="#d5dde6"/>
+      <stop offset="48%" stop-color="#3d4656"/>
+      <stop offset="100%" stop-color="#07080c"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="206" rx="50" ry="9" fill="#000" opacity="0.45"/>
+  <path fill="url(#bishopStone)" stroke="#f7fafc" stroke-width="3.5" stroke-linejoin="round" d="M30 176h100l-10 20H40z"/>
+  <path fill="url(#bishopStone)" stroke="#f7fafc" stroke-width="3.5" d="M52 150c-16 8-24 18-24 26h104c0-8-8-18-24-26-6-28-10-48-28-70-18 22-22 42-28 70z"/>
+  <ellipse cx="80" cy="108" rx="26" ry="9" fill="url(#bishopStone)" stroke="#f7fafc" stroke-width="3"/>
+  <path fill="url(#bishopStone)" stroke="#f7fafc" stroke-width="3.5" d="M80 18c22 18 34 40 34 62 0 16-8 26-18 30H64c-10-4-18-14-18-30 0-22 12-44 34-62z"/>
+  <path d="M80 34v46" stroke="#f8fafc" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="80" cy="16" r="8" fill="#f8fafc"/>
+  <ellipse cx="66" cy="58" rx="8" ry="16" fill="#fff" opacity="0.28"/>
+</svg>

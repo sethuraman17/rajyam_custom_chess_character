@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 220">
+  <defs>
+    <linearGradient id="kingStone" x1="18%" y1="0%" x2="82%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="16%" stop-color="#d5dde6"/>
+      <stop offset="48%" stop-color="#3d4656"/>
+      <stop offset="100%" stop-color="#07080c"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="206" rx="54" ry="9" fill="#000" opacity="0.45"/>
+  <path fill="url(#kingStone)" stroke="#f7fafc" stroke-width="3.5" stroke-linejoin="round" d="M26 178h108l-10 18H36z"/>
+  <path fill="url(#kingStone)" stroke="#f7fafc" stroke-width="3.5" d="M42 168c4-28 14-46 38-54 24 8 34 26 38 54z"/>
+  <path fill="url(#kingStone)" stroke="#f7fafc" stroke-width="3.5" d="M40 112h80l8 36H32z"/>
+  <path fill="url(#kingStone)" stroke="#f7fafc" stroke-width="3.5" d="M48 78h64l8 28H40z"/>
+  <rect x="72" y="22" width="16" height="48" rx="3" fill="#f8fafc"/>
+  <rect x="56" y="36" width="48" height="16" rx="3" fill="#f8fafc"/>
+  <ellipse cx="64" cy="96" rx="8" ry="16" fill="#fff" opacity="0.22"/>
+</svg>

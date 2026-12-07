@@ -1,0 +1,13 @@
+node_modules
+dist
+.vite
+test-results
+playwright-report
+blob-report
+*.log
+.DS_Store
+public/engine/*.js
+public/engine/*.wasm
+public/assets/characters/*.webp
+public/assets/manifest.json
+demo/rajyam-linkedin.mp4
